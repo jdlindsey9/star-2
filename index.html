@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Star Appears</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #000;
+    }
+
+    #star {
+      font-size: 100px;
+      color: gold;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="star">⭐</div>
+
+  <script>
+    // Remove the star after 15 seconds (15000 ms)
+    setTimeout(() => {
+      const star = document.getElementById("star");
+      if (star) {
+        star.remove();
+      }
+    }, 15000);
+  </script>
+
+</body>
+</html>
